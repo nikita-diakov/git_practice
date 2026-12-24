@@ -1,0 +1,15 @@
+# Ignore the Python virtual environment
+venv/
+
+# Ignore Python bytecode cache directories
+__pycache__/
+
+# Ignore all .log files
+*.log
+
+# Ignore IDE and editor configuration directories
+.vscode/
+.idea/
+
+# (Optional) Ignore files containing sensitive data (passwords, API keys)
+.env
